@@ -1,18 +1,18 @@
-# 🎧 immersionpod
+# immersionpod
 
 Automated MPD and ImmersionPod setup utility for audio language immersion.
 
 ---
 
-## ✨ Features
+## Features
 
-- 📦 **Automated Dependencies**: Installs `mpd`, `mpc`, and `ffmpeg` via `pacman`.
-- 🎧 **`impd` Downloader**: Installs the official `impd` tool to `/usr/local/bin/impd`.
-- ⚙️ **Automatic Config**: Generates PipeWire-compatible `~/.config/mpd/mpd.conf` and sets `video_dir=~/Videos/Anime`.
+- **Automated Dependencies**: Installs `mpd`, `mpc`, and `ffmpeg` via `pacman`.
+- **`impd` Downloader**: Installs the official `impd` tool to `/usr/local/bin/impd`.
+- **Automatic Config**: Generates PipeWire-compatible `~/.config/mpd/mpd.conf` and sets `video_dir=~/Videos/Anime`.
 
 ---
 
-## 📦 Quick Start
+## Quick Start
 
 Run this one-liner in your terminal:
 
@@ -22,7 +22,7 @@ curl -sSL https://raw.githubusercontent.com/Praveensenpai/immersionpod/main/inst
 
 ---
 
-## ⚡ Usage
+## Usage
 
 ```bash
 impd-setup
@@ -30,6 +30,6 @@ impd-setup
 
 ---
 
-## 📜 License
+## License
 
 MIT
